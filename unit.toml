@@ -1,0 +1,16 @@
+# The unit's facts (126): what it is, its tier, its decisions and its live test.
+kind = "app"
+tier = "stable"
+what = "The room this computer is in, from Home Assistant: bar entry, popout, widget, overview and mode reactions."
+decisions = [88, 106, 121]
+options = [
+  "programs.spectra.home",
+  "programs.spectra.shell.settings.home",
+  "programs.spectra.advanced.services.manage",
+]
+config = "home.toml or config.toml [home]"
+live = [
+  "cargo test -p spectra-home (the fake HA WebSocket server in homeassistant/fake.rs)",
+  "nix develop -c spectra-org/shell/tools/gallery/render.sh <out> all HomeBar,HomePopout,HomeWidget,HomeOverview,HomeAccounts and look at the PNGs",
+  "a local Home Assistant (nixpkgs#home-assistant, temp config dir, 127.0.0.1, token_file) and spectra-home status, areas, entities with temp XDG_RUNTIME_DIR/XDG_STATE_HOME/SPECTRA_HOME_CONFIG",
+]

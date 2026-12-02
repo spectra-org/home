@@ -1,0 +1,57 @@
+# The docs site's pictures of the home app (147): gallery `Page` or `Page--cell`.
+showcase = "SceneHome"
+
+# The overview's part: its picture, and its visual settings as chips that
+# change only "Your changes" (no picture per value yet).
+[[card]]
+part = "The overview"
+title = "The overview"
+icon = "home"
+[[card.shot]]
+label = "Window"
+shot = "SceneHome"
+caption = "The home overview as an app window: the room's lights and facts."
+
+[[card]]
+part = "The overview"
+title = "Where it opens"
+setting = "overview.place"
+
+[[card]]
+part = "The overview"
+title = "Bar entry"
+setting = "bar.look"
+
+[[card]]
+part = "The overview"
+title = "Widget"
+setting = "widget.look"
+
+# The other settings by purpose (a key, or a prefix of keys).
+[[group]]
+title = "The account and the room"
+settings = [
+  "enable",
+  "url",
+  "name",
+  "token_file",
+  "token_command",
+  "area",
+  "facts",
+]
+
+[[group]]
+title = "What it shows"
+settings = ["entities", "dashboards", "modes"]
+
+[[group]]
+title = "The overview and the bar"
+settings = ["overview", "bar"]
+
+[[group]]
+title = "The widget"
+settings = ["widget"]
+
+[[group]]
+title = "Reactions to modes"
+settings = ["react"]

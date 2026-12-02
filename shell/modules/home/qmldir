@@ -1,0 +1,4 @@
+singleton Home Home.qml
+singleton HomeLink HomeLink.qml
+singleton HomeHost HomeHost.qml
+singleton HomeAccounts HomeAccounts.qml

@@ -1,0 +1,29 @@
+# The docs site's Apps page of the home app (147): how it runs, its accounts
+# and what it supports. Facts from the code; keep it short.
+module = "spectra-home"
+alone = "Only the service and the CLI: no window of its own yet"
+shell_adds = "Everything you see: bar entry, popout, widget, overview"
+
+standalone = [
+  "No window of its own yet: without the shell you get the service and its CLI (`spectra-home status|entities|areas|area <room>`).",
+]
+with_shell = [
+  "The room this computer is in: a bar entry with its lights and climate, a popout, a desktop widget.",
+  "The overview of every room and your Home Assistant dashboards, as a window, panel or drawer (`spectra-home open`, the launcher entry Spectra Home).",
+  "Modes can act on Home Assistant, e.g. dim the lights while a film plays (`[react]`).",
+]
+accounts = [
+  "Add Home Assistant on the overview's **Accounts** page or with `spectra-home login <url>`: sign in in the browser (a long-lived token is made for Spectra) or paste a long-lived token. The first account is the one in use.",
+  "Tokens go to the keyring, or come from `token_file` / `token_command`.",
+  "The room is picked in the app (\"This computer\") or with `spectra-home area <room>`; the config's `area` is only the default.",
+]
+
+[services]
+columns = ["Server", "What works", "Sign-in"]
+rows = [
+  [
+    "Home Assistant (WebSocket API)",
+    "Areas from its registries; lights (on, off, brightness, colour), switches, fans, scenes and scripts; climate shown; your dashboards (shown read-only, cards it can't draw open in Home Assistant)",
+    "Browser sign-in or a long-lived token",
+  ],
+]

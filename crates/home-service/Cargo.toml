@@ -1,0 +1,37 @@
+[package]
+name = "spectra-home"
+version = "0.3.2"
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "spectra-home"
+path = "src/main.rs"
+
+# The Home Assistant service: `spectra-home serve`, its CLI and the
+# HA adapter. Builds on spectra-home-core and the kit only.
+[dependencies]
+anyhow = "1.0.104"
+async-tungstenite = { version = "0.35", default-features = false, features = [
+  "handshake",
+  "futures-03-sink",
+] }
+futures-rustls = { version = "0.26", default-features = false, features = [
+  "ring",
+  "tls12",
+] }
+getrandom = "0.3.4"
+percent-encoding = "2"
+rustix = { version = "1", features = ["fs", "process", "system"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+spectra-accounts = { git = "https://github.com/spectra-org/kit", tag = "v0.3.0" }
+spectra-home-core = { path = "../home-core" }
+spectra-servicekit = { git = "https://github.com/spectra-org/kit", tag = "v0.3.0" }
+spectra-rt = { git = "https://github.com/spectra-org/kit", tag = "v0.3.0" }
+spectra-secret = { git = "https://github.com/spectra-org/kit", tag = "v0.3.0" }
+ureq = "3"
+webpki-roots = "1"
+
+[dev-dependencies]
+tempfile = "3.27.0"
