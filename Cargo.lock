@@ -1311,7 +1311,7 @@ source = "git+https://github.com/spectra-org/kit?tag=v0.3.0#07c319991b331d5310ab
 
 [[package]]
 name = "spectra-home"
-version = "0.3.2"
+version = "0.3.3"
 dependencies = [
  "anyhow",
  "async-tungstenite",
@@ -1333,7 +1333,7 @@ dependencies = [
 
 [[package]]
 name = "spectra-home-core"
-version = "0.3.2"
+version = "0.3.3"
 dependencies = [
  "anyhow",
  "schemars",
