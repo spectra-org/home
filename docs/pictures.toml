@@ -1,31 +1,60 @@
 # The docs site's pictures of the home app (147): gallery `Page` or `Page--cell`.
 showcase = "SceneHome"
 
-# The overview's part: its picture, and its visual settings as chips that
-# change only "Your changes" (no picture per value yet).
-[[card]]
-part = "The overview"
-title = "The overview"
-icon = "home"
-[[card.shot]]
-label = "Window"
-shot = "SceneHome"
-caption = "The home overview as an app window: the room's lights and facts."
-
+# Each part: one picture per value of its visual setting (the chips swap
+# it), the others at their defaults.
 [[card]]
 part = "The overview"
 title = "Where it opens"
+icon = "home"
 setting = "overview.place"
 
-[[card]]
-part = "The overview"
-title = "Bar entry"
-setting = "bar.look"
+[[card.shot]]
+value = "window"
+shot = "SceneHomePlaces--window"
+caption = "The home overview as an app window: the room's lights and facts."
+
+[[card.shot]]
+value = "panel"
+shot = "SceneHomePlaces--panel"
+caption = "A panel in the middle of the screen."
+
+[[card.shot]]
+value = "drawer"
+shot = "SceneHomePlaces--drawer"
+caption = "A drawer out of the right edge."
 
 [[card]]
-part = "The overview"
-title = "Widget"
+part = "The bar entry"
+title = "Look"
+icon = "thermostat"
+setting = "bar.look"
+
+[[card.shot]]
+value = "chip"
+shot = "SceneHomeChipClose--chip"
+caption = "The bar's home entry close up: the room's temperature under the glyph."
+
+[[card.shot]]
+value = "glyph"
+shot = "SceneHomeGlyphClose--glyph"
+caption = "The bar's home entry close up: the glyph only."
+
+[[card]]
+part = "The widget"
+title = "Look"
+icon = "widgets"
 setting = "widget.look"
+
+[[card.shot]]
+value = "compact"
+shot = "SceneHomeWidgetClose--compact"
+caption = "The room's widget docked at the right edge, close up."
+
+[[card.shot]]
+value = "full"
+shot = "SceneHomeWidgetClose--full"
+caption = "The room's widget docked at the right edge, close up."
 
 # The other settings by purpose (a key, or a prefix of keys).
 [[group]]
