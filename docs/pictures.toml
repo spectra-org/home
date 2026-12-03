@@ -2,7 +2,8 @@
 showcase = "SceneHome"
 
 # Each part: one picture per value of its visual setting (the chips swap
-# it), the others at their defaults.
+# it), the others at their defaults. `area`: the value's footprint on its
+# chip (where it puts the app).
 [[card]]
 part = "The overview"
 title = "Where it opens"
@@ -12,16 +13,19 @@ setting = "overview.place"
 [[card.shot]]
 value = "window"
 shot = "SceneHomePlaces--window"
+area = "full"
 caption = "The home overview as an app window: the room's lights and facts."
 
 [[card.shot]]
 value = "panel"
 shot = "SceneHomePlaces--panel"
+area = "center"
 caption = "A panel in the middle of the screen."
 
 [[card.shot]]
 value = "drawer"
 shot = "SceneHomePlaces--drawer"
+area = "edge"
 caption = "A drawer out of the right edge."
 
 [[card]]
