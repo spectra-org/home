@@ -1,0 +1,9 @@
+# The docs site's providers of the home app (147): what it reads and sends.
+# Facts from crates/home-service/src/homeassistant (WebSocket API).
+
+[[provider]]
+type = "Smart home"
+name = "Home Assistant"
+reads = "Areas, devices and entities from its registries; the entities' live states; your dashboards and panels; your user name"
+sends = "What you switch: lights (on, off, brightness, colour), switches, fans, scenes, scripts; the actions of `[react]` when a mode changes"
+sign_in = "Browser sign-in (a long-lived token is made for Spectra) or a long-lived token you paste"

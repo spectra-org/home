@@ -18,12 +18,3 @@ accounts = [
   "The room is picked in the app (\"This computer\") or with `spectra-home area <room>`; the config's `area` is only the default.",
 ]
 
-[services]
-columns = ["Server", "What works", "Sign-in"]
-rows = [
-  [
-    "Home Assistant (WebSocket API)",
-    "Areas from its registries; lights (on, off, brightness, colour), switches, fans, scenes and scripts; climate shown; your dashboards (shown read-only, cards it can't draw open in Home Assistant)",
-    "Browser sign-in or a long-lived token",
-  ],
-]
