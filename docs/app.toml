@@ -17,4 +17,3 @@ accounts = [
   "Tokens go to the keyring, or come from `token_file` / `token_command`.",
   "The room is picked in the app (\"This computer\") or with `spectra-home area <room>`; the config's `area` is only the default.",
 ]
-
