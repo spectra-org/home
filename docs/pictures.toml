@@ -53,12 +53,12 @@ setting = "widget.look"
 [[card.shot]]
 value = "compact"
 shot = "SceneHomeWidgetClose--compact"
-caption = "The room's widget docked at the right edge, close up."
+caption = "The room's widget docked at the right edge."
 
 [[card.shot]]
 value = "full"
 shot = "SceneHomeWidgetClose--full"
-caption = "The room's widget docked at the right edge, close up."
+caption = "The room's widget docked at the right edge."
 
 # The other settings by purpose (a key, or a prefix of keys).
 [[group]]
