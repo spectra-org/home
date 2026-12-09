@@ -3,6 +3,7 @@ pragma Singleton
 import QtQuick
 import Quickshell
 import "."
+import "../../core"
 import "../accounts/accounts.js" as Accounts
 
 // Home's accounts (the accounts kit's provider): every account from
@@ -143,12 +144,12 @@ Singleton {
         const u = signin?.step === "browser" ? (signin.url ?? "") : "";
         if (u !== "" && u !== opened && HomeLink.connected && Home.fake === null) {
             opened = u;
-            Qt.openUrlExternally(u);
+            AppScope.openUrl(u);
         }
     }
     function openWeb(a: var): void {
         if (a?.url && Home.fake === null)
-            Qt.openUrlExternally(a.url);
+            AppScope.openUrl(a.url);
     }
 
     // --- Words ------------------------------------------------------------------

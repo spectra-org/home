@@ -4,6 +4,7 @@ import Quickshell
 import Quickshell.Hyprland
 import Quickshell.Io
 import QtQuick
+import "../../core"
 import "home.js" as H
 import "boards.js" as B
 
@@ -105,7 +106,7 @@ Singleton {
     function openInHa(i: var): void {
         const link = i?.link ?? "";
         if (link !== "" && fake === null)
-            Qt.openUrlExternally(link);
+            AppScope.openUrl(link);
     }
 
     // --- Overview -------------------------------------------
@@ -178,7 +179,7 @@ Singleton {
     // A template card's `url` tap.
     function openUrl(url: string): void {
         if (url !== "" && fake === null)
-            Qt.openUrlExternally(url);
+            AppScope.openUrl(url);
     }
     // A dashboard gone (removed in HA, hidden by the config) leaves for the grid.
     readonly property var dashboards: info?.dashboards ?? []
