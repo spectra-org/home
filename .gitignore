@@ -14,3 +14,4 @@
 /shell/modules/accounts
 # the editor's qmlls: written by the dev shell
 /.qmlls.ini
+/shell/assets/fonts
