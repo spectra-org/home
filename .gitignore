@@ -12,3 +12,5 @@
 /shell/designs/minimal/blocks
 /shell/designs/minimal/motion
 /shell/modules/accounts
+# the editor's qmlls: written by the dev shell
+/.qmlls.ini

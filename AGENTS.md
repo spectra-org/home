@@ -18,6 +18,7 @@ The brief for this repo; the project-wide rules follow at the end. Tier: stable.
 - The room is a runtime choice (`home/choices.json`, `spectra-home area`); the config's `area` is only the default. HA area changes show within a second (registries watched live).
 - `spectra-home open` needs a running shell (fails with a hint otherwise).
 - Bar entry "home" shows nothing while the service is absent, off or not connected.
+- The editor's qmlls runs outside the dev shell and takes its import paths (Qt, Quickshell) from `.qmlls.ini` (git-ignored), which the dev shell writes on entry: enter it (or `direnv reload`) after a `flake.lock` change, then restart qmlls.
 
 ## Live test
 1. `cargo test -p spectra-home -p spectra-home-core` (fake HA server).
