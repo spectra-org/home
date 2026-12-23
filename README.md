@@ -1,22 +1,26 @@
 # Spectra Home
 
-Home Assistant for the room this computer is in: its lights, switches, fans, scenes and scripts, your Home Assistant dashboards, and actions when Spectra's mode changes (for example dim the lights when a game starts). A background service talks to Home Assistant over its WebSocket API.
+Home Assistant controls for the room your computer is in.
 
 ![Home in the shell](https://spectra-org.github.io/shots/catppuccin-macchiato/SceneHome-filled.webp)
 
-Everything you see (a bar entry, a popout, a desktop widget and an overview window) is drawn by the [Spectra shell](https://github.com/spectra-org/shell). Without the shell you get the service and the CLI only; there is no window of its own yet.
+## Features
 
-It signs in to Home Assistant in the browser, or with a long-lived token. The token goes to the keyring, or comes from a `token_file` or `token_command`.
+- The room's lights, switches, fans, scenes and scripts.
+- Your Home Assistant dashboards.
+- Actions when Spectra's mode changes, e.g. dim the lights when a game starts.
+- Talks to Home Assistant over its WebSocket API from a background service.
+- Needs the [Spectra shell](https://github.com/spectra-org/shell) for anything you see: a bar entry, a popout, a desktop widget and an overview window. Without it you get the service and CLI only.
 
 ## Install
 
-The shell's module includes this app:
+With the Spectra shell's module:
 
 ```nix
 programs.spectra.home.enable = true;
 ```
 
-On its own, from this flake:
+On its own:
 
 ```nix
 # flake.nix
@@ -27,15 +31,26 @@ imports = [ inputs.spectra-home.homeManagerModules.default ];
 programs.spectra.home.enable = true;
 ```
 
-Then sign in and pick the room:
+## Usage
 
 ```sh
-spectra-home login https://home.example.org
-spectra-home area office
+spectra-home login https://home.example.org   # in the browser, or with a long-lived token
+spectra-home area office                      # the room this computer is in
 ```
 
-Settings go under `programs.spectra.home.settings` or in `~/.config/spectra/home.toml`. Every setting: https://spectra-org.github.io/apps/home. The CLI and how it works inside: `docs/details.md`.
+The token goes to the keyring, or comes from a `token_file` or `token_command`.
 
-## Licence
+## Configuration
 
-GPL-3.0-only (`LICENSE`). Shared code comes from the [kit](https://github.com/spectra-org/kit).
+Settings go in `programs.spectra.home.settings` or `~/.config/spectra/home.toml`. Every setting: [spectra-org.github.io/apps/home](https://spectra-org.github.io/apps/home). The CLI and how it works: [`docs/details.md`](docs/details.md).
+
+## Development
+
+```sh
+nix develop -c cargo test --workspace
+nix flake check
+```
+
+## License
+
+GPL-3.0-only. Shared code comes from the [kit](https://github.com/spectra-org/kit).
