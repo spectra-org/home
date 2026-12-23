@@ -9,9 +9,13 @@
     };
     perSystem = {
         config,
+        inputs',
         pkgs,
         ...
     }: {
-        packages.spectra-home = pkgs.callPackage ../package.nix {inherit (config.packages) spectra-workspace;};
+        packages.spectra-home = pkgs.callPackage ../package.nix {
+            inherit (config.packages) spectra-workspace;
+            spectra-qml-kit = inputs'.kit.packages.spectra-qml-kit;
+        };
     };
 }

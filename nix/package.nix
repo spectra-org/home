@@ -8,6 +8,8 @@
     xdg-utils,
     callPackage,
     spectra-workspace ? callPackage ./workspace.nix {},
+    # The kit's QML package only for its installIcon (the app icon from its template).
+    spectra-qml-kit ? callPackage ((import ./sources.nix).kit + "/qml/nix/package.nix") {},
 }:
 stdenvNoCC.mkDerivation {
     pname = "spectra-home";
@@ -36,7 +38,7 @@ stdenvNoCC.mkDerivation {
     installPhase = ''
         runHook preInstall
         install -Dm755 ${spectra-workspace}/bin/spectra-home $out/bin/spectra-home
-        install -Dm644 ${./spectra-home.svg} $out/share/icons/hicolor/scalable/apps/spectra-home.svg
+        ${spectra-qml-kit.installIcon} ${./icon-template.svg} spectra-home $out
         wrapProgram $out/bin/spectra-home \
           --set-default SPECTRA_HOME $out/bin/spectra-home \
           --prefix PATH : ${lib.makeBinPath [xdg-utils]}
