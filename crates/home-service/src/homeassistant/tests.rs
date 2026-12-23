@@ -2,6 +2,7 @@
 
 mod dashboards;
 mod login;
+mod message;
 
 use serde_json::json;
 use spectra_rt::time::{Duration, timeout};
