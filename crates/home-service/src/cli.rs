@@ -1,4 +1,4 @@
-//! `spectra-home` (088): the service and its command line. Arguments are
+//! `spectra-home`: the service and its command line. Arguments are
 //! read by hand (a handful of words, as `spectra-music`).
 
 mod control;

@@ -165,7 +165,7 @@ async fn open_goes_to_app_clients() {
     assert!(done.await.unwrap());
 }
 
-/// `area` (121) is kept in choices.json, never in the config; the config's
+/// `area` is kept in choices.json, never in the config; the config's
 /// `area` stays the default and comes back with `null`.
 #[spectra_rt::test]
 async fn the_room_is_kept_in_app_state() {

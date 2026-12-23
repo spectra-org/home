@@ -1,8 +1,8 @@
-//! The home service (088): `spectra-home serve`. One per socket; it owns
+//! The home service: `spectra-home serve`. One per socket; it owns
 //! the HA connection (`run`) and answers clients (`clients`). Config:
 //! home.toml or Spectra's `[home]`, watched; a valid change restarts the
 //! connection (the host's modes are kept, the reaction baseline starts
-//! over). Accounts (106): the accounts side (`accounts`) answers the
+//! over). Accounts: the accounts side (`accounts`) answers the
 //! accounts page; what it or the CLI writes to accounts.json, and a new
 //! token, restart the connection with the account as it is now. Stops on
 //! `quit`, SIGTERM/SIGINT, or, while home is off, once no client was
@@ -111,7 +111,7 @@ pub async fn serve(mut o: Opts) -> anyhow::Result<()> {
     let feed = spectra_rt::spawn(feed::feed(loop_state, acc_state, out));
     let (bye_tx, bye_rx) = wch::channel(false);
     let (tx, mut from) = mpsc::unbounded_channel();
-    // Which build this is (108): clients replace another install.
+    // Which build this is: clients replace another install.
     let me = spectra_home_core::launch::Build::running();
     let ctx = Arc::new(clients::Ctx {
         state: state_rx,
@@ -139,7 +139,7 @@ pub async fn serve(mut o: Opts) -> anyhow::Result<()> {
     let mut raw = loaded.unwrap_or_default();
     let acc_file = core::file(&o.dir);
     let mut acc_watch = store::Watch::new(&acc_file);
-    // The app's room choice (121) over the account in use.
+    // The app's room choice over the account in use.
     let choices_file = choices::file(&o.dir);
     let mut choices_watch = store::Watch::new(&choices_file);
     let effective = |raw: &Config| {

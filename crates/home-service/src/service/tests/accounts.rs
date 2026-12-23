@@ -1,4 +1,4 @@
-//! The accounts page through the socket (106), against the fake Home
+//! The accounts page through the socket, against the fake Home
 //! Assistant and a fake keyring: a config account without a token is
 //! "Sign in needed" and locked, a pasted token signs it in; an account
 //! added in the app with HA's browser sign-in lands in accounts.json and

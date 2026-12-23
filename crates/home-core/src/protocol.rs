@@ -33,7 +33,7 @@ pub enum ClientMsg {
         id: Option<String>,
     },
     /// The computer's room for the account in use (an HA area id or
-    /// name), kept in the app's state (121); `null`: back to the
+    /// name), kept in the app's state; `null`: back to the
     /// config's `area`. No reply: the state follows.
     Area {
         #[serde(default)]

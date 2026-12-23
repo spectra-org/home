@@ -29,7 +29,7 @@ pub enum Input {
     Modes(Vec<String>),
     /// The dashboards clients show now.
     Viewing(Vec<String>),
-    /// The room chosen in the app (121): (area, chosen there). The room
+    /// The room chosen in the app: (area, chosen there). The room
     /// is resolved again without a reconnect.
     Area(Option<String>, bool),
 }

@@ -1,4 +1,4 @@
-//! `spectra-home` (088): see `cli::USAGE`.
+//! `spectra-home`: see `cli::USAGE`.
 
 use std::sync::Arc;
 

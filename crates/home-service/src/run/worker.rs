@@ -199,7 +199,7 @@ impl Worker {
         self.status(status, None);
     }
 
-    /// A new room (121): resolved at once while connected, else on the
+    /// A new room: resolved at once while connected, else on the
     /// next registries.
     pub fn set_area(&mut self, area: Option<String>, chosen: bool) {
         self.cfg.area = area;

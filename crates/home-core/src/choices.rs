@@ -1,4 +1,4 @@
-//! What is chosen in the app, not in the config (121): the computer's
+//! What is chosen in the app, not in the config: the computer's
 //! room per account, in `<state>/home/choices.json` beside accounts.json.
 //! The config's `area` is only the default.
 

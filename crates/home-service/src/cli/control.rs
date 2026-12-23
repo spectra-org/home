@@ -1,4 +1,4 @@
-//! Talking to the running service (088): status, entities, areas, open, quit.
+//! Talking to the running service: status, entities, areas, open, quit.
 //! service that does not answer is started when home is on.
 
 use std::time::Duration;

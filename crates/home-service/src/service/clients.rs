@@ -1,7 +1,7 @@
-//! The service's clients (088): the shell, the Spectra daemon, the CLI.
+//! The service's clients: the shell, the Spectra daemon, the CLI.
 //! Each gets `hello` and the state, then every state change; its actions
 //! and host modes go to the loop, a failed action comes back to it alone,
-//! as does the answer to an accounts request (106). `open` goes on to every
+//! as does the answer to an accounts request. `open` goes on to every
 //! app client (the overview opens in the shell). Until a client names
 //! itself as an app (`hello` from anyone but `spectra`), it gets the state
 //! without the accounts page's addresses, sign-in and test (`for_host`):
@@ -23,7 +23,7 @@ pub enum FromClient {
     Msg(ClientMsg, UnboundedSender<(String, String)>),
     /// Client `conn` shows this dashboard now (none: none, or it left).
     Viewing(u64, Option<String>),
-    /// An `account_*` request (106) and where its answer goes.
+    /// An `account_*` request and where its answer goes.
     Account(ClientMsg, UnboundedSender<ServerMsg>),
 }
 

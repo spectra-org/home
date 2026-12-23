@@ -1,4 +1,4 @@
-//! The state the clients read (106): the run loop's (`HomeInfo`) with the
+//! The state the clients read: the run loop's (`HomeInfo`) with the
 //! accounts side's part (`accounts::compose`), sent on when either changes.
 
 use spectra_home_core::model::HomeInfo;
